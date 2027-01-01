@@ -11,9 +11,23 @@ To write a Python program that calculates the **area of a circle** based on the 
 4. **Execute the program**: Create an object of the class and call the method with the radius value.
 
 ## 🧾 Program
+```python
+import math
 
-Add code here
+radius = float(input("Enter the radius of the circle: "))
 
+class cse:
+    def mech(self, r):
+        area = math.pi * (r ** 2)
+        print(f"Area of the circle: {area:.2f}")
+
+obj = cse()
+obj.mech(radius)
+```
 ## Output
+<img width="560" height="186" alt="image" src="https://github.com/user-attachments/assets/d8589aae-b70c-46c9-a743-0b1ece439d0a" />
+
 
 ## Result
+Thus, the Python program to calculate the area of a circle using the `cse` class and `mech` method was executed successfully and the output was verified.
+
